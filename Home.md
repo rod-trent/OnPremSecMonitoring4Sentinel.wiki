@@ -6,15 +6,15 @@ The On-Prem Security Monitoring for Sentinel solution is comprised of System Cen
 
 Review the following resources for setup, configuration, and customization:
 
-* <a href="https://cda.ms/2Yv" target="_blank">Installing and Configuring On Prem Security Monitoring for Sentinel Integration</a><br>
+* <a href="https://cda.ms/2Zs" target="_blank">Installing and Configuring On Prem Security Monitoring for Sentinel Integration</a><br>
 
-* <a href="https://cda.ms/2Yw" target="_blank">On Prem Security Monitoring For Sentinel Management Pack Summary</a><br>
+* <a href="https://cda.ms/2Zt" target="_blank">On Prem Security Monitoring For Sentinel Management Pack Summary</a><br>
 
-* <a href="https://cda.ms/2YB" target="_blank">SCOM Security Monitoring and Sentinel Integration</a><br>
+* <a href="https://cda.ms/2Zv" target="_blank">SCOM Security Monitoring and Sentinel Integration</a><br>
 
-* <a href="https://cda.ms/2YL" target="_blank">Forwarding Additional Alerts and/or Events into the Cloud</a><br>
+* <a href="https://cda.ms/2Zw" target="_blank">Forwarding Additional Alerts and/or Events into the Cloud</a><br>
 
-* <a href="https://cda.ms/2YQ" target="_blank">Syslog Support for SCOM using On Prem Security Monitoring for Sentinel</a><br>
+* <a href="https://cda.ms/2Zx" target="_blank">Syslog Support for SCOM using On Prem Security Monitoring for Sentinel</a><br>
 
 <br>Follow and interact with the authors for questions, suggestions, and support on Twitter:
 
